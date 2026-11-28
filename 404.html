@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página não encontrada — Bíblia em 1 Ano</title>
+    <style>
+      :root {
+        --bg: #faf9f6;
+        --surface: #ffffff;
+        --text: #1c1917;
+        --text-secondary: #57534e;
+        --primary: #b45309;
+        --primary-hover: #92400e;
+        --border: #d6d3d1;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111318;
+          --surface: #1a1e26;
+          --text: #f5f5f4;
+          --text-secondary: #a8a29e;
+          --primary: #f59e0b;
+          --primary-hover: #fbbf24;
+          --border: #3d4554;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 560px;
+        text-align: center;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 36px 28px;
+      }
+      .eyebrow {
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--primary);
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: 2rem;
+        margin: 10px 0 12px;
+      }
+      p {
+        color: var(--text-secondary);
+        margin: 0 0 24px;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+      }
+      a {
+        text-decoration: none;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 0.92rem;
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+      a.primary {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #ffffff;
+      }
+      a.primary:hover {
+        background: var(--primary-hover);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="eyebrow">Erro 404</span>
+      <h1>Página não encontrada</h1>
+      <p>
+        O endereço acessado não existe ou foi movido. Utilize os atalhos abaixo para acessar os
+        documentos oficiais do <strong>Bíblia em 1 Ano</strong>.
+      </p>
+      <div class="links" id="nav-404">
+        <a class="primary" data-route="" href="./">Página inicial</a>
+        <a data-route="privacidade/" href="./privacidade/">Privacidade</a>
+        <a data-route="termos/" href="./termos/">Termos de Uso</a>
+        <a data-route="suporte/" href="./suporte/">Suporte</a>
+      </div>
+    </main>
+    <script>
+      (function () {
+        var repoBase = '/biblia-em-um-ano-site/';
+        var base = window.location.pathname.indexOf(repoBase) === 0 ? repoBase : '/';
+        var links = document.querySelectorAll('#nav-404 a[data-route]');
+        for (var i = 0; i < links.length; i += 1) {
+          links[i].setAttribute('href', base + links[i].getAttribute('data-route'));
+        }
+      })();
+    </script>
+  </body>
+</html>
