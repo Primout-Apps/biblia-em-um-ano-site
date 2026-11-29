@@ -1,5 +1,5 @@
 (function () {
-  var STORAGE_KEY = 'biblia1ano-site-theme';
+  var STORAGE_KEY = 'biblior-site-theme';
   var VALID_THEMES = ['light', 'sepia', 'dark'];
 
   function resolveInitialTheme() {

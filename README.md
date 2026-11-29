@@ -1,6 +1,6 @@
-# Bíblia em 1 Ano — Site Oficial e Páginas Legais (Primout Apps)
+# Biblior — Site Oficial e Páginas Legais (Primout Apps)
 
-Site estático público publicado via **GitHub Pages** com as páginas oficiais exigidas pela **Apple App Store** e **Google Play Store** para o aplicativo **Bíblia em 1 Ano** (`com.primoutapps.bibliaemumano`).
+Site estático público publicado via **GitHub Pages** com as páginas oficiais exigidas pela **Apple App Store** e **Google Play Store** para o aplicativo **Biblior** (`com.primoutapps.biblior`).
 
 ## URLs Públicas
 
